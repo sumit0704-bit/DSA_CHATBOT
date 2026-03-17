@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Mentor AI v2.0</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-robot"></i>
+                <span>Code Mentor AI</span>
+            </div>
+            <nav>
+                <div class="nav-item active"><i class="fas fa-home"></i> Dashboard</div>
+                <div class="nav-item"><i class="fas fa-history"></i> History</div>
+                
+            </nav>
+            <div class="sidebar-footer">
+                Code Mentor AI v2.0<br>Powered by Gemini API
+            </div>
+        </aside>
+
+        <main class="content">
+            <header>
+                <h2><i class="fas fa-question-circle" style="color: #22d3ee;"></i> Ask a Coding Question</h2>
+            </header>
+
+            <div class="info-box">
+                <i class="fas fa-info-circle"></i>
+                <div>
+                    <strong>How to use:</strong> Ask any coding-related question in any programming language. The AI is specialized to help with coding problems and concepts.<br>
+                    <span>For non-coding questions, responses may be unpredictable!</span>
+                </div>
+            </div>
+
+            <section class="input-section">
+                <label><i class="fas fa-terminal"></i> Your Coding Question</label>
+                <textarea id="userInput" placeholder="Type your question here..."></textarea>
+                <button id="askBtn"><i class="fas fa-paper-plane"></i> Ask Coding Instructor</button>
+            </section>
+
+            <section class="response-section">
+                <h3><i class="fas fa-graduation-cap" style="color: #10b981;"></i> Instructor's Response</h3>
+                <div id="aiResponse" class="ai-box">
+                    Welcome to <strong>Coding Instructor AI!</strong> I'm here to help you with any programming questions you have.
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="config.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>

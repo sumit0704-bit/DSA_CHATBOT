@@ -1,0 +1,121 @@
+:root {
+    --bg-main: #0f172a;
+    --bg-sidebar: #0a0f1e;
+    --accent: #6366f1;
+    --text-dim: #94a3b8;
+    --border: #1e293b;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--bg-main);
+    color: white;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    height: 100vh;
+}
+
+/* Sidebar Styling */
+.sidebar {
+    background-color: var(--bg-sidebar);
+    padding: 25px;
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #38bdf8;
+    margin-bottom: 40px;
+}
+
+.nav-item {
+    padding: 12px;
+    color: var(--text-dim);
+    cursor: pointer;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    transition: 0.3s;
+}
+
+.nav-item i { margin-right: 10px; }
+.nav-item:hover, .nav-item.active {
+    background-color: #1e293b;
+    color: #a78bfa;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    font-size: 0.75rem;
+    color: #475569;
+}
+
+/* Main Content Styling */
+.content {
+    padding: 40px;
+    overflow-y: auto;
+}
+
+.info-box {
+    background: #1e1b4b;
+    border: 1px solid #4338ca;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.input-section {
+    padding: 25px; /* Adjust this value to change the internal "breathing room" */
+    background: #161e2e;
+    border-radius: 12px;
+    border: 1px solid #1e293b;
+    display: flex;
+    flex-direction: column;
+}
+
+textarea {
+    width: 100%;             /* Fills the container */
+    box-sizing: border-box;  /* Ensures padding doesn't increase total width */
+    background: transparent;
+    border: 1px solid #1e293b; 
+    color: #94a3b8;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 15px;        /* Spacing from the label */
+    margin-bottom: 15px;     /* Spacing from the button */
+    resize: none;
+    outline: none;
+    display: block;          /* Prevents inline spacing issues */
+}
+
+#askBtn {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.ai-box {
+    background: #161e2e;
+    border: 1px solid var(--border);
+    padding: 25px;
+    border-radius: 12px;
+    min-height: 100px;
+    line-height: 1.6;
+}
