@@ -15,9 +15,8 @@
                 <span>Code Mentor AI</span>
             </div>
             <nav>
-                <div class="nav-item active"><i class="fas fa-home"></i> Dashboard</div>
-                <div class="nav-item"><i class="fas fa-history"></i> History</div>
-                
+                <div class="nav-item active" data-view="dashboard"><i class="fas fa-home"></i> Dashboard</div>
+                <div class="nav-item" data-view="history"><i class="fas fa-history"></i> History</div>
             </nav>
             <div class="sidebar-footer">
                 Code Mentor AI v2.0<br>Powered by Gemini API
@@ -37,17 +36,24 @@
                 </div>
             </div>
 
-            <section class="input-section">
-                <label><i class="fas fa-terminal"></i> Your Coding Question</label>
-                <textarea id="userInput" placeholder="Type your question here..."></textarea>
-                <button id="askBtn"><i class="fas fa-paper-plane"></i> Ask Coding Instructor</button>
-            </section>
+            <div id="dashboardView">
+                <section class="input-section">
+                    <label><i class="fas fa-terminal"></i> Your Coding Question</label>
+                    <textarea id="userInput" placeholder="Type your question here..."></textarea>
+                    <button id="askBtn"><i class="fas fa-paper-plane"></i> Ask Coding Instructor</button>
+                </section>
 
-            <section class="response-section">
-                <h3><i class="fas fa-graduation-cap" style="color: #10b981;"></i> Instructor's Response</h3>
-                <div id="aiResponse" class="ai-box">
-                    Welcome to <strong>Coding Instructor AI!</strong> I'm here to help you with any programming questions you have.
-                </div>
+                <section class="response-section">
+                    <h3><i class="fas fa-graduation-cap" style="color: #10b981;"></i> Instructor's Response</h3>
+                    <div id="aiResponse" class="ai-box">
+                        Welcome to <strong>Coding Instructor AI!</strong> I'm here to help you with any programming questions you have.
+                    </div>
+                </section>
+            </div>
+
+            <section class="history-section" id="historyView" style="display:none;">
+                <h3><i class="fas fa-history" style="color:#a78bfa;"></i> Recent Questions</h3>
+                <div id="historyList"></div>
             </section>
         </main>
     </div>
